@@ -1,0 +1,129 @@
+/* ── RESET ── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0; padding: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+button { cursor: pointer; font-family: inherit; border: none; background: none; }
+input, select, textarea { font-family: inherit; outline: none; }
+textarea { resize: none; }
+img { display: block; max-width: 100%; }
+
+/* ── TOKENS ── */
+:root {
+  --bg:       #09090f;
+  --surface:  #0f0f18;
+  --card:     #14141f;
+  --card2:    #18182a;
+  --border:   #1e1e30;
+  --border2:  #2a2a40;
+  --text:     #eeeef8;
+  --sub:      #7878a0;
+  --muted:    #3a3a58;
+  --accent:   #6c5ce7;
+  --accent2:  #d63089;
+  --green:    #00c896;
+  --amber:    #f0a500;
+  --red:      #e84040;
+  --ice:      #00d4ff;
+
+  --r-xs:   6px;
+  --r-sm:   10px;
+  --r-md:   14px;
+  --r-lg:   20px;
+  --r-xl:   28px;
+  --r-full: 999px;
+
+  --shadow-sm: 0 2px 8px rgba(0,0,0,.4);
+  --shadow-md: 0 4px 20px rgba(0,0,0,.5);
+}
+
+/* ── BASE ── */
+html, body {
+  height: 100%; width: 100%;
+  position: fixed; top: 0; left: 0;
+  overscroll-behavior: none;
+  overscroll-behavior-y: none;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── SCROLLABLE AREAS ── */
+.scrollable {
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+}
+.scrollable::-webkit-scrollbar { display: none; }
+.scrollable-x {
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+.scrollable-x::-webkit-scrollbar { display: none; }
+
+/* ── TYPOGRAPHY ── */
+.t-hero    { font-size: 36px; font-weight: 900; letter-spacing: -1.5px; line-height: 1.1; }
+.t-title   { font-size: 22px; font-weight: 800; letter-spacing: -0.5px; }
+.t-section { font-size: 18px; font-weight: 800; letter-spacing: -0.3px; }
+.t-body    { font-size: 14px; line-height: 1.6; }
+.t-small   { font-size: 12px; }
+.t-label   { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.2px; color: var(--sub); }
+.t-mono    { font-family: 'SF Mono', 'Courier New', monospace; font-variant-numeric: tabular-nums; }
+.t-accent  {
+  background: linear-gradient(135deg, var(--accent), var(--accent2));
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.t-green  { color: var(--green); }
+.t-red    { color: var(--red); }
+.t-amber  { color: var(--amber); }
+.t-sub    { color: var(--sub); }
+.t-muted  { color: var(--muted); }
+
+/* ── ANIMATIONS ── */
+@keyframes fadeUp   { from { opacity:0; transform:translateY(14px); } to { opacity:1; transform:translateY(0); } }
+@keyframes fadeIn   { from { opacity:0; } to { opacity:1; } }
+@keyframes slideUp  { from { transform:translateY(100%); } to { transform:translateY(0); } }
+@keyframes popIn    { from { transform:scale(0.75); opacity:0; } to { transform:scale(1); opacity:1; } }
+@keyframes blink    { 0%,100%{opacity:1;} 50%{opacity:0;} }
+@keyframes pulse    { 0%,100%{opacity:1;} 50%{opacity:.5;} }
+@keyframes glow     { 0%,100%{box-shadow:0 0 0 0 rgba(108,92,231,.5);} 50%{box-shadow:0 0 0 10px rgba(108,92,231,0);} }
+@keyframes rippleKf { to { transform:scale(4); opacity:0; } }
+@keyframes confetti { 0%{transform:translateY(0) rotate(0deg);opacity:1;} 100%{transform:translateY(300px) rotate(720deg);opacity:0;} }
+
+.anim-fade-up  { animation: fadeUp .3s ease both; }
+.anim-fade-in  { animation: fadeIn .25s ease both; }
+.anim-pop-in   { animation: popIn .3s cubic-bezier(.34,1.56,.64,1) both; }
+
+/* stagger */
+.stagger > *:nth-child(1){animation-delay:.03s}
+.stagger > *:nth-child(2){animation-delay:.06s}
+.stagger > *:nth-child(3){animation-delay:.09s}
+.stagger > *:nth-child(4){animation-delay:.12s}
+.stagger > *:nth-child(5){animation-delay:.15s}
+.stagger > *:nth-child(6){animation-delay:.18s}
+.stagger > *:nth-child(7){animation-delay:.21s}
+.stagger > *:nth-child(8){animation-delay:.24s}
+
+/* ── RIPPLE ── */
+.ripple-wave {
+  position: absolute; border-radius: 50%;
+  background: rgba(255,255,255,.12);
+  transform: scale(0);
+  animation: rippleKf .55s linear;
+  pointer-events: none;
+}
+/* ── CONFETTI ── */
+.confetti-p {
+  position: fixed; width: 7px; height: 7px;
+  border-radius: 2px; pointer-events: none; z-index: 9999;
+  animation: confetti 1s ease-in forwards;
+}
