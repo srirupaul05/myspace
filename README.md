@@ -7,7 +7,7 @@ It provides a place to organize notes, manage schedules, set alarms, and keep im
 
 🌐 **Live Demo:** https://srirupaul05.github.io/myspace/
 
-💻 **Source Code:** https://github.com/srirupaul05/myspace
+💻 **Source Code:** [https://github.com/srirupaul05/myspace](https://srirupaul05.github.io/myspace/)
 
 ---
 
