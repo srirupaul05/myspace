@@ -1,13 +1,13 @@
-# ✨ My Space
-### Your Personal Space. Your Notes. Your Time. Your World.
+# ✨ MY SPACE
+### Your Private Universe.
 
-**My Space** is a personal productivity web application designed to bring everyday essentials into one convenient digital workspace.
+A personal productivity and organization web application that brings your everyday essentials together in one place.
 
-It provides a place to organize notes, manage schedules, set alarms, and keep important pictures together — helping users manage their daily activities in a simple and accessible environment.
+**My Space** is designed to be your own digital workspace — where you can organize your schedule, manage tasks, set alarms, track events, write notes, and create countdown timers without switching between multiple applications.
 
-🌐 **Live Demo:** https://srirupaul05.github.io/myspace/
+🌐 **Live Demo:** [My Space](https://srirupaul05.github.io/myspace/)
 
-💻 **Source Code:** [https://github.com/srirupaul05/myspace](https://srirupaul05.github.io/myspace/)
+💻 **Source Code:** [GitHub Repository](https://github.com/srirupaul05/myspace)
 
 ---
 
@@ -33,23 +33,46 @@ It provides a place to organize notes, manage schedules, set alarms, and keep im
 
 ## 🌟 Features
 
-- 📝 **Notes:** Create and manage personal notes and keep important information organized.
-- 📅 **Calendar:** Keep track of schedules, dates, and important events.
-- ⏰ **Alarm:** Set alarms and manage reminders for everyday activities.
-- 🖼️ **Picture Gallery:** Keep personal pictures organized in one place.
-- 📱 **Progressive Web App Structure:** Includes a web app manifest and service worker for PWA capabilities.
-- 🎨 **User-Friendly Interface:** Designed to provide a simple and convenient personal workspace.
+### 📚 Personal Productivity
+
+- **Schedule Management:** Organize your classes with subject names, teacher details, room information, and schedules.
+- **Task Manager:** Create tasks, track completion, and filter tasks by status and priority.
+- **Alarm System:** Set alarms with custom labels and recurring schedules, including daily and weekday options.
+- **Calendar:** Create and manage events with dates, times, and optional notes.
+- **Notes:** Write and organize personal notes in your workspace.
+- **Countdown Timers:** Create timers for upcoming events, goals, and important dates.
+
+### 🔐 Account & Administration
+
+- **User Authentication:** Login and account registration.
+- **Invite-Based Registration:** New users can register using an invitation code.
+- **Admin Panel:** Manage members and invitation codes.
+- **Member Management:** Administrative tools for managing workspace members.
+
+### 📎 Attachments
+
+- Image attachments
+- PDF attachments
+
+### 📱 Progressive Web App Structure
+
+The project includes a web app manifest and service worker, providing the foundation for Progressive Web App functionality.
+
+---
 
 ## 🛠️ Tech Stack
 
 | Technology | Purpose |
 |---|---|
 | HTML5 | Application structure |
-| CSS3 | Styling and responsive design |
-| JavaScript | Interactive features and functionality |
-| JSON | Application configuration and manifest |
-| Service Workers | PWA and offline-support infrastructure |
-| Git & GitHub | Version control and hosting |
+| CSS3 | Styling and responsive interface |
+| JavaScript | Interactive functionality |
+| JSON | Application configuration |
+| Service Workers | PWA infrastructure |
+| Git & GitHub | Version control and deployment |
+| GitHub Pages | Website hosting |
+
+---
 
 ## 📂 Project Structure
 
@@ -58,18 +81,26 @@ myspace/
 │
 ├── My Space/
 │   ├── css/
+│   │
 │   ├── js/
+│   │
 │   ├── index.html
 │   ├── manifest.json
 │   ├── settings.json
 │   └── sw.js
 │
+├── .github/
+│   └── workflows/
+│       └── deploy.yml
+│
 └── README.md
 ```
 
+---
+
 ## 🚀 Getting Started
 
-Want to run My Space locally?
+You can run My Space locally by following these steps.
 
 **1. Clone the repository**
 
@@ -85,38 +116,54 @@ cd myspace/"My Space"
 
 **3. Run the application**
 
-Open `index.html` in your browser or use the Live Server extension in VS Code.
+Open `index.html` using VS Code Live Server or another local development server.
 
-For full PWA functionality, run the application through a local development server.
+---
 
 ## 🌍 Deployment
 
-My Space is hosted using **GitHub Pages**, with GitHub Actions for automated deployment.
+My Space is hosted using GitHub Pages, with GitHub Actions automating the deployment process.
+
+Every push to the `main` branch triggers the deployment workflow.
 
 **Live Website:** https://srirupaul05.github.io/myspace/
 
+---
+
 ## 🔮 Future Improvements
 
-- Cloud synchronization across multiple devices.
-- Improved calendar and event management.
-- Enhanced notification and reminder functionality.
-- Better customization and personalization options.
-- Improved offline experience and PWA support.
+- Cloud-based data synchronization.
+- Enhanced task and calendar management.
+- Improved notification and reminder systems.
+- Additional workspace customization options.
+- Enhanced offline functionality.
+- Improved attachment management.
+
+---
 
 ## 🤝 Contributing
 
-Suggestions, improvements, and contributions are welcome!
+Ideas, suggestions, and improvements are welcome!
 
-Feel free to fork the repository, explore the code, and submit a pull request.
+Feel free to explore the repository, suggest enhancements, or contribute to making My Space better.
+
+---
 
 ## 👨‍💻 Author
 
 **Srirup Paul**
 
-Computer Science & Engineering — Artificial Intelligence and Machine Learning
+Computer Science & Engineering  
+Artificial Intelligence and Machine Learning
 
 [GitHub Profile](https://github.com/srirupaul05)
 
 ---
 
-*My Space — A little space for everything that matters.* ✨
+<div align="center">
+
+### ✨ MY SPACE
+
+*Your Private Universe. Everything in Its Place.*
+
+</div>
