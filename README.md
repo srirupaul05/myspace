@@ -1,25 +1,4 @@
-<div align="center">
-  <img
-    src="assets/myspace-banner.png"
-    alt="My Space - Your Private Universe"
-    width="100%"
-    style="
-      border-radius: 24px;
-      -webkit-mask-image: linear-gradient(
-        to bottom,
-        black 0%,
-        black 75%,
-        transparent 100%
-      );
-      mask-image: linear-gradient(
-        to bottom,
-        black 0%,
-        black 75%,
-        transparent 100%
-      );
-    "
-  />
-</div>
+
 # ✨ MY SPACE
 ### Your Private Universe.
 
@@ -188,4 +167,3 @@ Artificial Intelligence and Machine Learning
 
 *Your Private Universe. Everything in Its Place.*
 
-</div>
