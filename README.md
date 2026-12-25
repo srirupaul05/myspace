@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="assets/myspace-banner.png" 
+       alt="My Space - Your Private Universe"
+       width="100%">
+</p>
 # ✨ MY SPACE
 ### Your Private Universe.
 
